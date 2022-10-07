@@ -1,5 +1,3 @@
-<h1>Assignment 1 - Virtual Spaces</h1>
-
 Create a thirty-second animation in Blender that evokes a frozen snapshot in time—guiding the viewer through a setting in which a story's action will soon take place, or possibly through the aftermath of what has taken place already. Populate your environment with features that are suitable for your concept: trees, buildings, vehicles, animals, people, food items, space junk, etc. Think about strategies for keeping your environment from becoming too predictable.
 
 Your primary creative constraint is that the camera, and nothing else in the scene, must be moved with keyframe animation.
