@@ -1,11 +1,11 @@
 ## Photogrammetry
 ### Free: 
-* [https://www.regard3d.org](Regard3D) (Win, Mac, Linux)
-* [https://github.com/colmap/colmap/releases](Colmap) (Windows, Mac, Linux)
-* [https://alicevision.org/#meshroom](Meshroom) (Win, Linux)
+* [Regard3D](https://www.regard3d.org) (Win, Mac, Linux)
+* [Colmap](https://github.com/colmap/colmap/releases) (Windows, Mac, Linux)
+* [Meshroom](https://alicevision.org/#meshroom) (Win, Linux)
 ### Paid:
-* [https://www.agisoft.com/downloads/installer](Metashape) (Win, Mac, Linux)
-* [https://www.capturingreality.com/realitycapture](Reality Capture) (Win) 
+* [Metashape](https://www.agisoft.com/downloads/installer) (Win, Mac, Linux)
+* [Reality Capture](https://www.capturingreality.com/realitycapture) (Win) 
 
 ## Grease Pencil
 * [https://dedouze.com](Dedouze)
