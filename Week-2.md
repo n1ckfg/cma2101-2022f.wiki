@@ -7,4 +7,4 @@
 * [Reality Capture](https://www.capturingreality.com/realitycapture) (Win) 
 
 ### Grease Pencil
-* [https://dedouze.com](Dedouze)
+* [Dedouze](https://dedouze.com)
