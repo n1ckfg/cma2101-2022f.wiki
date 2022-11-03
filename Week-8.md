@@ -1,3 +1,3 @@
-[Get your CMA Paperspace VM](https://www.youtube.com/watch?v=cVSpcIS23Io)
-[Paperspace](https://www.paperspace.com)
-[Parsec](https://parsec.app)
+* [Get your CMA Paperspace VM](https://www.youtube.com/watch?v=cVSpcIS23Io)
+* [Paperspace](https://www.paperspace.com)
+* [Parsec](https://parsec.app)
