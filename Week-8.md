@@ -1,1 +1,1 @@
-TK
+[Get your Paperspace VM](https://www.youtube.com/watch?v=cVSpcIS23Io)
